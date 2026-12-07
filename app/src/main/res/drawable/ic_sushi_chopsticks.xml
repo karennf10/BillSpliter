@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="140dp"
+    android:viewportWidth="180"
+    android:viewportHeight="140">
+
+    <!-- Bayangan lembut di bawah sushi -->
+    <path
+        android:fillColor="#227C3A16"
+        android:pathData="M35,112 C35,104 145,104 145,112 C145,120 35,120 35,112 Z" />
+
+    <!-- Nasi Sushi (Shari) -->
+    <path
+        android:fillColor="#FFFDF9"
+        android:pathData="M48,84 C48,74 132,74 132,84 L128,102 C126,108 54,108 52,102 Z" />
+
+    <!-- Tekstur halus nasi -->
+    <path
+        android:fillColor="#EFE8DC"
+        android:pathData="M56,95 C72,100 108,100 124,95 L122,103 C106,107 74,107 58,103 Z" />
+
+    <!-- Irisan Salmon Segar di atas nasi -->
+    <path
+        android:fillColor="#FF6E40"
+        android:pathData="M40,80 C44,62 136,60 140,80 C142,88 128,90 90,88 C52,90 38,88 40,80 Z" />
+
+    <!-- Garis Lemak Putih Khas Salmon (Marbling) -->
+    <path
+        android:strokeColor="#FFD2C2"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M58,69 Q66,77 62,85" />
+    <path
+        android:strokeColor="#FFD2C2"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M78,66 Q86,76 82,86" />
+    <path
+        android:strokeColor="#FFD2C2"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M98,66 Q106,76 102,86" />
+    <path
+        android:strokeColor="#FFD2C2"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M118,68 Q125,76 121,85" />
+
+    <!-- Kilau cahaya di atas salmon -->
+    <path
+        android:strokeColor="#88FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,67 C75,62 105,62 126,67" />
+
+    <!-- Sumpit Belakang (Kayu Bambu) -->
+    <path
+        android:fillColor="#B87A44"
+        android:pathData="M6,16 L12,11 L132,74 L129,78 Z" />
+
+    <!-- Sumpit Depan (Kayu Bambu Terang) -->
+    <path
+        android:fillColor="#D99B5E"
+        android:pathData="M2,34 L8,28 L124,84 L121,89 Z" />
+
+    <!-- Bayangan jepitan sumpit di atas salmon -->
+    <path
+        android:strokeColor="#447A290E"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M86,66 L122,86" />
+</vector>

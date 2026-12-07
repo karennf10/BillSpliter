@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#1E2229</color>
+    <color name="bg_screen">#FFF9F5</color>
+    <color name="coral_start">#FF5E62</color>
+    <color name="coral_end">#FF7B7B</color>
+    <color name="peach_start">#FF9966</color>
+    <color name="peach_end">#FFB75E</color>
+    <color name="blue_accent">#38B6FF</color>
+    <color name="text_primary">#22252A</color>
+    <color name="text_secondary">#8A9099</color>
+    <color name="green_paid">#2ECC71</color>
+    <color name="green_paid_bg">#E8F8F0</color>
+    <color name="red_unpaid">#FA5A64</color>
+    <color name="red_unpaid_bg">#FFEBEE</color>
+    <color name="border_soft">#F0E6DF</color>
+</resources>

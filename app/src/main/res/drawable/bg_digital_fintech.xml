@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base Gradient Latar Belakang -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#F4F6FB"
+                android:centerColor="#EEF1F8"
+                android:endColor="#E6E9F5"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Aksen Cahaya Ungu/Coral Lembut di Pojok Kanan Atas -->
+    <item
+        android:top="-120dp"
+        android:right="-100dp"
+        android:width="320dp"
+        android:height="320dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="160dp"
+                android:startColor="#26FF6B6B"
+                android:endColor="#00FF6B6B" />
+        </shape>
+    </item>
+
+    <!-- Aksen Cahaya Biru-Ungu di Bagian Tengah Bawah -->
+    <item
+        android:bottom="-100dp"
+        android:left="-80dp"
+        android:width="340dp"
+        android:height="340dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="170dp"
+                android:startColor="#227B61FF"
+                android:endColor="#007B61FF" />
+        </shape>
+    </item>
+</layer-list>

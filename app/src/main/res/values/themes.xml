@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.BillSplitter" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/coral_start</item>
+        <item name="colorPrimaryVariant">@color/coral_end</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/peach_start</item>
+        <item name="android:statusBarColor">@color/peach_start</item>
+    </style>
+</resources>
