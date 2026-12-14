@@ -9,7 +9,7 @@
     <View
         android:layout_width="240dp"
         android:layout_height="240dp"
-        android:layout_alignParentEnd="true"
+        android:layout_alignParentEnd=
         android:layout_marginTop="-60dp"
         android:layout_marginEnd="-70dp"
         android:background="@drawable/bg_glass_circle" />
@@ -102,6 +102,8 @@
                 android:textColor="#FFF6EC"
                 android:textSize="13sp" />
 
+        
+            <androidx.appcompat.widget.AppCompatButton
                 android:id="@+id/btnGetStarted"
                 android:layout_width="match_parent"
                 android:layout_height="52dp"
